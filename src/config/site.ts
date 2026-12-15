@@ -32,6 +32,17 @@ export type BeforeAfterResult = ImageAsset & {
   label: "Depois";
 };
 
+export type Testimonial = {
+  id: string;
+  name: string;
+  quote: string;
+  service?: string;
+  authorized: boolean;
+};
+
+// Cadastre somente depoimentos reais com autorização para publicação.
+export const testimonials: Testimonial[] = [];
+
 export const business = {
   ownerName: "Jeniffer Souza",
   brandName: "Arte no Olhar",

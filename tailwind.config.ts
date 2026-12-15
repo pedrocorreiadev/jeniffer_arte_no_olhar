@@ -8,15 +8,15 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        ivory: "#FAF6F2",
-        rose: "#E8D3CC",
-        marsala: "#955251",
-        coffee: "#302528",
-        gold: "#B29464"
+        ivory: "#F8F5EF",
+        nude: "#E7D7CB",
+        rose: "#C5A395",
+        cappuccino: "#806254",
+        coffee: "#302622"
       },
       fontFamily: {
-        sans: ["Inter", "Segoe UI", "Arial", "sans-serif"],
-        serif: ["Georgia", "Times New Roman", "serif"]
+        sans: ["var(--font-body)", "Arial", "sans-serif"],
+        serif: ["var(--font-heading)", "Georgia", "serif"]
       }
     }
   },

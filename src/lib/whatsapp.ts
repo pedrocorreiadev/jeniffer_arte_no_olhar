@@ -9,7 +9,7 @@ export function formatPrice(price: number) {
 
 export function buildWhatsAppMessage(service?: Service | null) {
   if (!service) {
-    return "Olá, Jeniffer! Tudo bem? Vim pelo seu site e gostaria de conhecer melhor seus serviços e consultar horários.";
+    return "Olá, Jeni! Conheci seu trabalho pelo site e gostaria de saber mais sobre os procedimentos e horários disponíveis.";
   }
 
   return `Olá, Jeniffer! Tudo bem? Vim pelo seu site e gostaria de agendar um atendimento.
